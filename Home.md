@@ -6,3 +6,9 @@ Make sure you have download the fdnn.h5 and vggish_model.ckpt from google drive 
 After you check that you've installed all the libraries, you can simply call the function 'predict' in script fdnn.py
 the parameter is the file address of the input audio
 The output of the function is the classification result in json format.
+
+
+**Running the Server**
+
+0. Clone this repo and install required packages with `pip install -r requirements.txt`
+1. Run `python server.py` to start up the server. Server is now listening on port 7000 of your host machine. 
