@@ -12,3 +12,5 @@ The output of the function is the classification result in json format.
 
 0. Clone this repo and install required packages with `pip install -r requirements.txt`
 1. Run `python server.py` to start up the server. Server is now listening on port 7000 of your host machine. 
+
+IP to use of the Design Showcase is 3.18.32.89. 
